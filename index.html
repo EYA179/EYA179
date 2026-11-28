@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Eya Zineddine · Machine Learning Engineer</title>
+  <title>Eya Zineddine · AI &amp; Cybersecurity</title>
   <script>
     try {
       if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light');
       var l = localStorage.getItem('lang'); if (l === 'fr' || l === 'en') document.documentElement.lang = l;
     } catch (e) {}
   </script>
-  <meta name="description" content="Eya Zineddine, Machine Learning engineer in Paris. M.Sc. in AI and ML (University of Cagliari), research on graph neural networks and anomaly detection for cybersecurity at CNAM." />
+  <meta name="description" content="Eya Zineddine, AI engineer in Paris, M.Sc. in Cybersecurity and Artificial Intelligence. From embedded sensors in Sfax to graph neural networks for network security at CNAM Paris." />
   <link rel="canonical" href="https://eyazineddine.com" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://eyazineddine.com" />
-  <meta property="og:title" content="Eya Zineddine · Machine Learning Engineer" />
-  <meta property="og:description" content="Graph neural networks, anomaly detection and ML for cybersecurity. Based in Paris." />
+  <meta property="og:title" content="Eya Zineddine · AI &amp; Cybersecurity" />
+  <meta property="og:description" content="From sensors in Sfax to graph neural networks in Paris. Anomaly detection and ML for network security." />
   <meta property="og:image" content="https://eyazineddine.com/assets/eya_graduate.jpg" />
   <meta name="twitter:card" content="summary" />
   <script type="application/ld+json">
@@ -23,7 +23,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Eya Zineddine",
-    "jobTitle": "Machine Learning Engineer",
+    "jobTitle": "AI Engineer",
     "url": "https://eyazineddine.com",
     "image": "https://eyazineddine.com/assets/eya_graduate.jpg",
     "email": "eyazineddine902@gmail.com",
@@ -34,7 +34,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="preconnect" href="https://server.arcgisonline.com" crossorigin />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="icon" type="image/png" href="assets/github-pp.png" />
@@ -42,295 +42,207 @@
 </head>
 <body>
 
-<nav class="nav" aria-label="Main">
-  <ul>
-    <li><a href="#about" data-i18n="nav.about">About</a></li>
-    <li><a href="#focus" data-i18n="nav.focus">Focus</a></li>
-    <li><a href="#experience" data-i18n="nav.exp">Experience</a></li>
-    <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
-    <li><a href="#journey" data-i18n="nav.journey">Journey</a></li>
-    <li><a href="#education" data-i18n="nav.edu">Education</a></li>
-    <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
-  </ul>
-  <div class="nav-ctrls">
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="top">
+  <a class="brand" href="#prologue">Eya Zineddine</a>
+  <nav class="chapters" aria-label="Chapters">
+    <a href="#ch1"><span>01</span> <b data-i18n="nav.1">Foundations</b></a>
+    <a href="#ch2"><span>02</span> <b data-i18n="nav.2">Specialisation</b></a>
+    <a href="#ch3"><span>03</span> <b data-i18n="nav.3">Research</b></a>
+    <a href="#ch4"><span>04</span> <b data-i18n="nav.4">Projects</b></a>
+    <a href="#ch5"><span>05</span> <b data-i18n="nav.5">Contact</b></a>
+  </nav>
+  <div class="ctrls">
     <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language">FR</button>
     <button class="icon-btn theme-btn" id="themeBtn" type="button" aria-label="Toggle light or dark mode">
       <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
     </button>
   </div>
-</nav>
+</header>
 
 <main>
-  <!-- Hero -->
-  <section class="hero" id="about">
-    <span id="hero" aria-hidden="true"></span>
-    <div class="wrap">
-      <div class="eyebrow grad-text" data-i18n="hero.eyebrow">Machine Learning Engineer · AI &amp; Cybersecurity</div>
-      <h1 data-i18n="hero.hi">Hi, I'm Eya</h1>
-      <div class="bubble" id="bubble" aria-live="polite"><span id="bubbleText"></span><span class="caret" aria-hidden="true"></span></div>
-      <div class="photo-wrap">
-        <img class="photo" src="assets/eya_graduate.jpg" alt="Eya Zineddine at her graduation, University of Cagliari" width="200" height="200" />
-        <span class="wave" aria-hidden="true">👋</span>
+
+  <!-- Prologue -->
+  <section class="prologue" id="prologue">
+    <span id="hero" aria-hidden="true"></span><span id="about" aria-hidden="true"></span>
+    <div class="prologue-inner">
+      <div class="prologue-text">
+        <p class="kicker" data-i18n="pro.k">AI Engineer · Paris</p>
+        <h1>Eya Zineddine</h1>
+        <p class="role" data-i18n="pro.role">Artificial Intelligence and Cybersecurity</p>
+        <p class="lede" data-i18n="pro.p">M.Sc. in Computer Engineering, Cybersecurity and Artificial Intelligence from the University of Cagliari, with six months of research at CNAM Paris. I am looking for a funded PhD or a machine learning role in France.</p>
+        <div class="cta">
+          <a class="btn" href="assets/Eya_Zineddine_Resume.pdf" target="_blank" rel="noopener" data-i18n="pro.cv">Resume (PDF)</a>
+          <a class="btn ghost" href="#ch1" data-i18n="pro.start">My career path</a>
+          <a class="btn ghost" href="#ch5" data-i18n="pro.contact">Contact</a>
+        </div>
+        <dl class="facts-row">
+          <div><dt>M.Sc.</dt><dd data-i18n="pro.f1">Cybersecurity and AI, 2026</dd></div>
+          <div><dt>6 <span data-i18n="pro.f2u">months</span></dt><dd data-i18n="pro.f2">ML research at CNAM Paris</dd></div>
+          <div><dt>96.13%</dt><dd data-i18n="pro.f3">test AUC on SWaT with my graph method</dd></div>
+          <div><dt>4</dt><dd data-i18n="pro.f4">languages: Arabic, French, English, Italian</dd></div>
+        </dl>
       </div>
+      <figure class="portrait">
+        <img src="assets/eya_graduate.jpg" alt="Eya Zineddine at her graduation, University of Cagliari" width="420" height="520" />
+      </figure>
+    </div>
+      </section>
+
+  <!-- Story with the sticky map -->
+  <div class="story">
+    <div class="map-col" aria-hidden="true">
+      <div class="map-sticky">
+        <div id="leaflet-map"></div>
+        <div class="map-label" id="mapLabel">Sfax</div>
+      </div>
+    </div>
+
+    <div class="text-col">
+
+      <!-- Chapter 1 -->
+      <section class="chapter" id="ch1" data-stop="0">
+        <p class="kicker"><span data-i18n="c1.k">01 · Foundations</span> · Sfax, Tunisia · 2018 to 2023</p>
+        <h2 data-i18n="c1.h">Embedded systems and real-world signals</h2>
+        <p data-i18n="c1.p1">I trained as an engineer at ENETCOM Sfax, with a Licence in ICT (IoT) and a Master 1 in Embedded Systems. At ESSE, I designed a wearable EMG monitoring system: ESP32 firmware, sensors on two muscle groups, a Flutter app with real-time Firebase sync, and signal processing in MATLAB.</p>
+        <p data-i18n="c1.p2">Validating it over more than 20 supervised test sessions taught me to work with noisy, incomplete data and to check it carefully before drawing conclusions.</p>
+        <ul class="facts">
+          <li data-i18n="c1.f1"><b>Licence in ICT, IoT</b>, then Master 1 in Embedded Systems</li>
+          <li data-i18n="c1.f2"><b>Four internships</b>: STEG, IGL Distribution, ESSE, Exadev</li>
+          <li data-i18n="c1.f3"><b>From hardware to web</b>: Arduino display, Laravel e-commerce platform</li>
+        </ul>
+        <blockquote><span class="bq-k" data-i18n="take.k">Key takeaway</span><span data-i18n="c1.q">Reliable results start with reliable data.</span></blockquote>
+      </section>
+
+      <!-- Chapter 2 -->
+      <section class="chapter" id="ch2" data-stop="1">
+        <p class="kicker"><span data-i18n="c2.k">02 · Specialisation</span> · Cagliari, Sardinia · 2023 to 2024</p>
+        <h2 data-i18n="c2.h">Artificial intelligence and cybersecurity</h2>
+        <p data-i18n="c2.p1">I moved to Italy for an M.Sc. in Computer Engineering, Cybersecurity and Artificial Intelligence at the University of Cagliari, with courses in machine learning, deep learning, computer vision and security.</p>
+        <p data-i18n="c2.p2">I built a skin cancer image classifier on more than 500 images, reaching above 90% accuracy, and was selected for an Erasmus exchange at CNAM Paris.</p>
+        <div class="stat-row">
+          <div class="stat"><span class="num">90%+</span><span data-i18n="c2.s1">accuracy on medical image classification</span></div>
+          <div class="stat"><span class="num">500+</span><span data-i18n="c2.s2">images in my skin cancer classification project</span></div>
+        </div>
+      </section>
+
+      <!-- Chapter 3 -->
+      <section class="chapter" id="ch3" data-stop="2">
+        <p class="kicker"><span data-i18n="c3.k">03 · Research</span> · Paris, France · 2024 to 2026</p>
+        <h2 data-i18n="c3.h">Machine learning for network security</h2>
+        <p data-i18n="c3.p1">During my Erasmus semester at CNAM Paris I studied network security, big data, digital forensics and malware analysis. I then joined the ROC research team for a six-month research internship (September 2025 to March 2026) on graph-based anomaly detection.</p>
+
+        <div class="beat">
+          <p class="beat-k" data-i18n="c3.b1k">The problem</p>
+          <p data-i18n="c3.b1">A graph neural network is only as good as the graph you give it. In real monitoring systems, nobody knows the true dependencies between variables, and their names are often anonymised.</p>
+        </div>
+        <div class="beat">
+          <p class="beat-k" data-i18n="c3.b2k">My approach</p>
+          <p data-i18n="c3.b2">A graph construction method that uses only the signals: PCA keeps the main patterns, and Dynamic Time Warping compares signals by shape, tolerating time shifts. It requires no feature names and plugs into the GraGOD framework without changing the models.</p>
+        </div>
+        <div class="result">
+          <p class="beat-k" data-i18n="c3.b3k">The result, on the SWaT industrial dataset</p>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-lbl" data-i18n="c3.r1">GDN without graph</span><div class="bar-track"><i class="bar base" style="--w:56.48%"></i></div><span class="bar-val">56.48%</span></div>
+            <div class="bar-row"><span class="bar-lbl" data-i18n="c3.r2">GDN with my PCA + DTW graph</span><div class="bar-track"><i class="bar ours" style="--w:96.13%"></i></div><span class="bar-val">96.13%</span></div>
+          </div>
+          <p class="small" data-i18n="c3.r3">Test AUC. The GCN model also improves, from 90% to 95.37%.</p>
+        </div>
+        <p data-i18n="c3.p2">On CISCO and WADI, results stayed close to chance across all graph configurations, which pointed to data quality as the main limitation. This is what draws me to research on better network data.</p>
+
+        <figure class="talk">
+          <img src="assets/roc-seminar.jpg" alt="Eya presenting graph neural networks at the ROC team seminar, CNAM Paris" loading="lazy" width="1536" height="1152" />
+          <figcaption>
+            <span class="kicker" data-i18n="c3.tk">ROC team seminar · CNAM Paris · 10 December 2025</span>
+            <b>Enhancing Anomaly Detection Using GNNs with PCA and DTW</b>
+            <a href="https://roc.cnam.fr/?p=5149" target="_blank" rel="noopener" data-i18n="c3.tl">See the seminar page ↗</a>
+          </figcaption>
+        </figure>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Chapter 4 -->
+  <section class="chapter wide" id="ch4">
+    <p class="kicker"><span data-i18n="c4.k">04 · Projects</span></p>
+    <h2 data-i18n="c4.h">Applied projects</h2>
+    <div class="projects">
+      <article class="project">
+        <p class="tagline">NASA CMAPSS · RUL</p>
+        <h3>AeroRUL Predictive Maintenance</h3>
+        <p data-i18n="p1.d">Predicts the remaining useful life of aircraft engines: ingestion, preprocessing, model workflow and a prediction interface.</p>
+        <p class="stack">PostgreSQL · RabbitMQ · Flask · Next.js</p>
+        <div class="links"><a href="https://aero-rul-predictive-maintenance.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/AeroRUL-Predictive-Maintenance" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+      <article class="project">
+        <p class="tagline">FastAPI · Computer Vision</p>
+        <h3>VisionLab Image Classification</h3>
+        <p data-i18n="p2.d">An image classification server with TorchVision models: upload, transformations, histograms and downloadable results.</p>
+        <p class="stack">FastAPI · TorchVision · ImageNet · PIL</p>
+        <div class="links"><a href="https://vision-lab-image-classification.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/VisionLab-Image-Classification-Server" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+      <article class="project">
+        <p class="tagline">Machine Learning · NLP</p>
+        <h3>PassGuard Password Strength</h3>
+        <p data-i18n="p3.d">Classifies weak, medium and strong passwords with TF-IDF features and a comparison of supervised models.</p>
+        <p class="stack">TF-IDF · Logistic Regression · AdaBoost · XGBoost</p>
+        <div class="links"><a href="https://passguard-password-strength-classi.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/PassGuard-Password-Strength-Classifier" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+      <article class="project">
+        <p class="tagline">Laravel · E-commerce</p>
+        <h3>Zedify Tech Commerce</h3>
+        <p data-i18n="p4.d">A tech shop with catalogue, cart, checkout, contact forms and an admin dashboard.</p>
+        <p class="stack">Laravel · Blade · Eloquent · SQLite</p>
+        <div class="links"><a href="https://zedify-tech-commerce.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/Zedify-Tech-Commerce" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+    </div>
+
+    <div class="toolbox">
+      <div><h4 data-i18n="t.ml">Machine learning</h4><p>PyTorch · scikit-learn · TensorFlow / Keras · pandas · NumPy · GNNs</p></div>
+      <div><h4 data-i18n="t.sec">Security</h4><p data-i18n="t.secv">Intrusion detection · network security · forensics · malware analysis</p></div>
+      <div><h4 data-i18n="t.code">Code</h4><p>Python · C / C++ · Java · JavaScript · MATLAB · SQL</p></div>
+      <div><h4 data-i18n="t.sys">Systems</h4><p>ESP32 · Arduino · Raspberry Pi · FPGA · Laravel · Flutter</p></div>
+    </div>
+  </section>
+
+  <!-- Chapter 5 -->
+  <section class="chapter wide finale" id="ch5">
+    <span id="contact" aria-hidden="true"></span>
+    <p class="kicker"><span data-i18n="c5.k">05 · Next step</span> · Paris · 2026</p>
+    <h2 data-i18n="c5.h">Open to PhD positions and machine learning roles</h2>
+    <p class="lede" data-i18n="c5.p">I completed my M.Sc. in September 2026 and I am based in Paris, available now. I am interested in graph machine learning, anomaly detection, time series and machine learning for networks and security.</p>
+    <div class="cta">
+      <a class="btn" href="mailto:eyazineddine902@gmail.com">eyazineddine902@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/eyazineddine/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/EYA179" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="assets/Eya_Zineddine_Resume.pdf" target="_blank" rel="noopener" data-i18n="pro.cv">Resume (PDF)</a>
+    </div>
+
+    <div class="chat">
+      <p class="kicker" data-i18n="ask.k">Ask my assistant</p>
+      <div class="bubble" id="bubble" aria-live="polite"><span id="bubbleText"></span><span class="caret" aria-hidden="true"></span></div>
       <div class="chips" id="chips">
         <button class="chip" type="button" data-q="research" data-i18n="chip.research">What's your research about?</button>
         <button class="chip" type="button" data-q="phd" data-i18n="chip.phd">Are you looking for a PhD?</button>
         <button class="chip" type="button" data-q="projects" data-i18n="chip.projects">Show me your projects</button>
         <button class="chip" type="button" data-q="stack" data-i18n="chip.stack">Your tech stack?</button>
-        <button class="chip" type="button" data-q="contact" data-i18n="chip.contact">How do I reach you?</button>
       </div>
       <form class="ask" id="askForm" autocomplete="off">
-        <label for="askInput" class="visually-hidden" style="position:absolute;left:-9999px" data-i18n="ask.label">Ask Eya a question</label>
-        <input id="askInput" name="q" maxlength="500" placeholder="Say something to Eya…" data-i18n-ph="ask.ph" />
+        <label for="askInput" class="sr-only" data-i18n="ask.label">Ask Eya a question</label>
+        <input id="askInput" name="q" maxlength="500" placeholder="Ask me anything…" data-i18n-ph="ask.ph" />
         <button type="submit" id="askBtn" aria-label="Send">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </button>
       </form>
-      <div class="ask-note" data-i18n="ask.note">Answers come from an AI assistant that knows my CV. For anything important, email me.</div>
-      <div class="cta">
-        <a class="btn-primary" href="assets/Eya_Zineddine_Resume.pdf" target="_blank" rel="noopener" data-i18n="cta.cv">Download Resume</a>
-        <a class="btn-link" href="https://www.linkedin.com/in/eyazineddine/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn-link" href="https://github.com/EYA179" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Focus -->
-  <section id="focus">
-    <div class="wrap">
-      <h2 class="section-title" data-i18n="focus.ttl">What I do</h2>
-      <div class="cards">
-        <article class="card reveal">
-          <h3 class="grad-text" data-i18n="f1.t">Graph ML &amp; Anomaly Detection</h3>
-          <p data-i18n="f1.d">Graph neural networks for intrusion detection, and multivariate time series anomaly detection combining PCA, Dynamic Time Warping and GNNs on the SWaT industrial dataset.</p>
-        </article>
-        <article class="card reveal">
-          <h3 class="grad-text" data-i18n="f2.t">Machine Learning for Cybersecurity</h3>
-          <p data-i18n="f2.d">Preprocessing pipelines for large, noisy security datasets and reproducible evaluation protocols, built during my research internship at CNAM Paris.</p>
-        </article>
-        <article class="card reveal">
-          <h3 class="grad-text" data-i18n="f3.t">Computer Vision &amp; Applied ML</h3>
-          <p data-i18n="f3.d">Medical image classification above 90% accuracy, an image classification server, and a predictive maintenance pipeline on NASA CMAPSS.</p>
-        </article>
-        <article class="card reveal">
-          <h3 class="grad-text" data-i18n="f4.t">Embedded Systems &amp; IoT</h3>
-          <p data-i18n="f4.d">From ESP32 firmware and EMG signal processing to Arduino Wi-Fi devices: I like models that meet real sensors.</p>
-        </article>
-      </div>
-
-      <h3 class="sub-title" data-i18n="tool.ttl">Toolbox</h3>
-      <div class="toolbox reveal">
-        <div>
-          <h4 class="grad-text" data-i18n="tool.lang">Languages</h4>
-          <div class="tags"><span class="tag">Python</span><span class="tag">C / C++</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">MATLAB</span><span class="tag">SQL</span><span class="tag">VBA</span></div>
-        </div>
-        <div>
-          <h4 class="grad-text" data-i18n="tool.ml">ML &amp; AI</h4>
-          <div class="tags"><span class="tag">PyTorch</span><span class="tag">TensorFlow / Keras</span><span class="tag">scikit-learn</span><span class="tag">pandas</span><span class="tag">NumPy</span><span class="tag">GNNs</span><span class="tag" data-i18n="tool.ts">Time series</span></div>
-        </div>
-        <div>
-          <h4 class="grad-text" data-i18n="tool.sec">Security</h4>
-          <div class="tags"><span class="tag" data-i18n="tool.ids">Intrusion detection</span><span class="tag" data-i18n="tool.net">Network security</span><span class="tag" data-i18n="tool.for">Forensics</span><span class="tag" data-i18n="tool.mal">Malware analysis</span><span class="tag" data-i18n="tool.web">Web security</span></div>
-        </div>
-        <div>
-          <h4 class="grad-text" data-i18n="tool.sys">Systems &amp; Web</h4>
-          <div class="tags"><span class="tag">ESP32</span><span class="tag">Arduino</span><span class="tag">Raspberry Pi</span><span class="tag">FPGA / VHDL</span><span class="tag">Laravel</span><span class="tag">Flutter</span><span class="tag">Firebase</span><span class="tag">Git</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience -->
-  <section id="experience">
-    <div class="wrap">
-      <h2 class="section-title" data-i18n="exp.ttl">Experience</h2>
-      <div class="timeline">
-        <article class="job reveal">
-          <div class="job-date" data-i18n="j1.date">Sep 2025 - Mar 2026</div>
-          <h3 data-i18n="j1.role">Machine Learning Engineer, Research Internship</h3>
-          <div class="job-org">@ <strong>CNAM</strong> · Paris, France</div>
-          <div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">GNNs</span><span class="tag" data-i18n="tool.ts">Time series</span></div>
-          <ul>
-            <li data-i18n="j1.b1">Built a scalable preprocessing pipeline for time series cybersecurity data, detecting and filtering attack-related anomalies across 4 benchmark datasets.</li>
-            <li data-i18n="j1.b2">Implemented an anomaly-aware training and evaluation workflow for GNN intrusion detection models, validated against 4 attack types.</li>
-            <li data-i18n="j1.b3">Designed reproducible evaluation protocols comparing anomaly-filtering strategies, and presented the work at the ROC team seminar.</li>
-          </ul>
-        </article>
-        <article class="job reveal">
-          <div class="job-date" data-i18n="j2.date">Jun 2023 - Jul 2023</div>
-          <h3 data-i18n="j2.role">Full Stack Software Engineer, Internship</h3>
-          <div class="job-org">@ <strong>Exadev</strong> · Sfax, Tunisia</div>
-          <div class="tags"><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">Git</span></div>
-          <ul>
-            <li data-i18n="j2.b1">Developed a Laravel e-commerce platform (50+ products) with secure authentication, cart, order tracking and user profiles.</li>
-            <li data-i18n="j2.b2">Built a responsive interface with a full checkout flow and role-based access control.</li>
-          </ul>
-        </article>
-        <article class="job reveal">
-          <div class="job-date" data-i18n="j3.date">Feb 2022 - Jun 2022</div>
-          <h3 data-i18n="j3.role">Embedded Systems &amp; IoT Engineer, Internship</h3>
-          <div class="job-org">@ <strong>ESSE</strong> · Sfax, Tunisia</div>
-          <div class="tags"><span class="tag">ESP32</span><span class="tag">Flutter</span><span class="tag">Firebase</span><span class="tag">MATLAB</span></div>
-          <ul>
-            <li data-i18n="j3.b1">Designed a wearable EMG monitoring system: ESP32 firmware, Grove-EMG sensors on 2 muscle groups, and a Flutter app with real-time Firebase sync.</li>
-            <li data-i18n="j3.b2">Processed and visualised EMG signals in MATLAB across 20+ supervised test sessions.</li>
-          </ul>
-        </article>
-        <article class="job reveal">
-          <div class="job-date" data-i18n="j4.date">Jun 2021 - Jul 2021</div>
-          <h3 data-i18n="j4.role">Embedded Development Internship</h3>
-          <div class="job-org">@ <strong>IGL Distribution</strong> · Sfax, Tunisia</div>
-          <ul>
-            <li data-i18n="j4.b1">Built a smart advertising display on Arduino with Wi-Fi and a real-time web control interface.</li>
-          </ul>
-        </article>
-        <article class="job reveal">
-          <div class="job-date" data-i18n="j5.date">Jul 2020</div>
-          <h3 data-i18n="j5.role">Data Internship</h3>
-          <div class="job-org">@ <strong>STEG</strong> · Sfax, Tunisia</div>
-          <ul>
-            <li data-i18n="j5.b1">Managed an energy consumption database and automated its analysis with VBA and Excel.</li>
-          </ul>
-        </article>
-      </div>
-
-      <h3 class="sub-title" data-i18n="talk.ttl">Talks</h3>
-      <article class="talk reveal">
-        <img src="assets/roc-seminar.jpg" alt="Eya presenting at the ROC team seminar, CNAM Paris" loading="lazy" />
-        <div>
-          <div class="meta" data-i18n="talk.meta">CNAM · ROC Team seminar · 10 December 2025 · Paris</div>
-          <h3>Enhancing Anomaly Detection Using GNNs with PCA and DTW</h3>
-          <p data-i18n="talk.d">I presented my work on anomaly detection for networking datasets, using graph neural networks combined with PCA and Dynamic Time Warping.</p>
-          <div class="tags"><span class="tag">GNN</span><span class="tag">PCA</span><span class="tag">DTW</span><span class="tag" data-i18n="talk.tag">Anomaly detection</span></div>
-          <p style="margin-top:16px"><a class="btn-link" href="https://roc.cnam.fr/?p=5149" target="_blank" rel="noopener" data-i18n="talk.link">See the seminar page →</a></p>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects">
-    <div class="wrap">
-      <h2 class="section-title" data-i18n="proj.ttl">Projects</h2>
-      <div class="projects">
-        <article class="card project reveal">
-          <div class="kicker grad-text">NASA CMAPSS · RUL</div>
-          <h3>AeroRUL Predictive Maintenance</h3>
-          <p data-i18n="p1.d">Predictive maintenance pipeline on CMAPSS data: ingestion, preprocessing, model workflow and a remaining-useful-life prediction interface.</p>
-          <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">RabbitMQ</span><span class="tag">Flask</span><span class="tag">Next.js</span></div>
-          <div class="links"><a href="https://aero-rul-predictive-maintenance.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/AeroRUL-Predictive-Maintenance" target="_blank" rel="noopener">GitHub ↗</a></div>
-        </article>
-        <article class="card project reveal">
-          <div class="kicker grad-text">FastAPI · Computer Vision</div>
-          <h3>VisionLab Image Classification Server</h3>
-          <p data-i18n="p2.d">Image classification server with TorchVision models: upload, transformations, histograms and downloadable results.</p>
-          <div class="tags"><span class="tag">FastAPI</span><span class="tag">TorchVision</span><span class="tag">ImageNet</span><span class="tag">PIL</span></div>
-          <div class="links"><a href="https://vision-lab-image-classification.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/VisionLab-Image-Classification-Server" target="_blank" rel="noopener">GitHub ↗</a></div>
-        </article>
-        <article class="card project reveal">
-          <div class="kicker grad-text">Machine Learning · NLP</div>
-          <h3>PassGuard Password Strength Classifier</h3>
-          <p data-i18n="p3.d">Classifies weak, medium and strong passwords with TF-IDF features and a comparison of supervised models.</p>
-          <div class="tags"><span class="tag">TF-IDF</span><span class="tag">Logistic Regression</span><span class="tag">AdaBoost</span><span class="tag">XGBoost</span></div>
-          <div class="links"><a href="https://passguard-password-strength-classi.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/PassGuard-Password-Strength-Classifier" target="_blank" rel="noopener">GitHub ↗</a></div>
-        </article>
-        <article class="card project reveal">
-          <div class="kicker grad-text">Laravel · E-commerce</div>
-          <h3>Zedify Tech Commerce</h3>
-          <p data-i18n="p4.d">Laravel e-commerce platform for a tech shop with catalogue, cart, checkout, contact forms and an admin dashboard.</p>
-          <div class="tags"><span class="tag">Laravel</span><span class="tag">Blade</span><span class="tag">Eloquent</span><span class="tag">SQLite</span></div>
-          <div class="links"><a href="https://zedify-tech-commerce.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/Zedify-Tech-Commerce" target="_blank" rel="noopener">GitHub ↗</a></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Journey -->
-  <section id="journey">
-    <div class="wrap">
-      <h2 class="section-title" data-i18n="jr.ttl">From one shore to the other</h2>
-      <p class="journey-sub" data-i18n="jr.sub">Scroll to follow the route · Sfax → Cagliari → Paris → Cagliari</p>
-      <div class="journey">
-        <div class="map-box"><div id="leaflet-map" role="img" aria-label="Map of Sfax, Cagliari and Paris"></div></div>
-        <div class="stops">
-          <article class="stop" data-i="0">
-            <div class="num grad-text">01</div>
-            <h3 data-i18n="s1.t">Sfax, Tunisia</h3>
-            <div class="when">2018 - 2023</div>
-            <ul>
-              <li data-i18n="s1.a">ENETCOM: Licence in ICT (IoT), then Master 1 in Embedded Systems</li>
-              <li data-i18n="s1.b">Internships at STEG, IGL Distribution, ESSE and Exadev</li>
-            </ul>
-          </article>
-          <article class="stop" data-i="1">
-            <div class="num grad-text">02</div>
-            <h3 data-i18n="s2.t">Cagliari, Sardinia</h3>
-            <div class="when" data-i18n="s2.w">Oct 2023 - Aug 2024</div>
-            <ul>
-              <li data-i18n="s2.a">M.Sc. in Computer Engineering, AI &amp; Machine Learning</li>
-              <li data-i18n="s2.b">Medical image classification project, selected for Erasmus in Paris</li>
-            </ul>
-          </article>
-          <article class="stop" data-i="2">
-            <div class="num grad-text">03</div>
-            <h3 data-i18n="s3.t">Paris, France</h3>
-            <div class="when" data-i18n="s3.w">Sep 2024 - Mar 2026</div>
-            <ul>
-              <li data-i18n="s3.a">Erasmus semester at CNAM: big data, network security, forensics, malware</li>
-              <li data-i18n="s3.b">Six-month ML research internship at CNAM on GNN anomaly detection</li>
-            </ul>
-          </article>
-          <article class="stop" data-i="3">
-            <div class="num grad-text">04</div>
-            <h3 data-i18n="s4.t">Cagliari, then Paris</h3>
-            <div class="when">2026</div>
-            <ul>
-              <li data-i18n="s4.a">M.Sc. completed in September 2026</li>
-              <li data-i18n="s4.b">Back in Paris, open to PhD positions and ML roles</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Education -->
-  <section id="education">
-    <div class="wrap">
-      <h2 class="section-title" data-i18n="edu.ttl">Education</h2>
-      <div class="edu">
-        <article class="card reveal">
-          <div class="edu-head"><h3>Università degli Studi di Cagliari</h3><span class="edu-year">2026</span></div>
-          <p class="deg" data-i18n="e1.d">M.Sc. in Computer Engineering, Artificial Intelligence &amp; Machine Learning</p>
-          <div class="loc" data-i18n="e1.l">Cagliari, Italy</div>
-        </article>
-        <article class="card reveal">
-          <div class="edu-head"><h3>Conservatoire national des arts et métiers (CNAM)</h3><span class="edu-year">2025</span></div>
-          <p class="deg" data-i18n="e2.d">Erasmus exchange semester: big data, network security, digital forensics, web security, malware analysis</p>
-          <div class="loc">Paris, France</div>
-        </article>
-        <article class="card reveal">
-          <div class="edu-head"><h3 data-i18n="e3.h">ENETCOM, National School of Electronics and Telecommunications of Sfax</h3><span class="edu-year">2023</span></div>
-          <p class="deg" data-i18n="e3.d">Master 1 in Embedded Systems · Licence in ICT, IoT specialisation (2022)</p>
-          <div class="loc" data-i18n="e3.l">Sfax, Tunisia</div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <h2 class="section-title" style="margin-bottom:14px" data-i18n="c.ttl">Interested in working together?</h2>
-      <p data-i18n="c.d">I'm open to PhD positions and machine learning roles in France.</p>
-      <div class="line"><span data-i18n="c.mail">Email:</span> <a href="mailto:eyazineddine902@gmail.com">eyazineddine902@gmail.com</a></div>
-      <div class="line"><span data-i18n="c.web">On the internet:</span> <a href="https://www.linkedin.com/in/eyazineddine/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/EYA179" target="_blank" rel="noopener">GitHub</a></div>
+      <p class="small" data-i18n="ask.note">Answers come from an AI assistant that knows my CV. For anything important, email me.</p>
     </div>
   </section>
 </main>
 
-<footer>© 2026 Eya Zineddine</footer>
+<footer>© 2026 Eya Zineddine · Paris</footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="main.js"></script>

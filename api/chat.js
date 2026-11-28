@@ -6,7 +6,7 @@ const MODEL = 'claude-haiku-4-5-20251001';
 
 const PROFILE = `
 Name: Eya Zineddine. Based in Paris, France. Email: eyazineddine902@gmail.com. LinkedIn: linkedin.com/in/eyazineddine. GitHub: github.com/EYA179.
-Status: completed an M.Sc. in Computer Engineering, specialised in Artificial Intelligence and Machine Learning, at the University of Cagliari (Italy) in September 2026. Looking for a funded PhD in France (topics such as graph ML, anomaly detection, time series, ML for cybersecurity) and also open to machine learning engineer roles. Available now, in Paris.
+Status: completed an M.Sc. in Computer Engineering, Cybersecurity and Artificial Intelligence, at the University of Cagliari (Italy) in September 2026. Looking for a funded PhD in France (topics such as graph ML, anomaly detection, time series, ML for cybersecurity) and also open to machine learning engineer roles. Available now, in Paris.
 Thesis: anomaly detection in multivariate time series, combining PCA, Dynamic Time Warping and graph neural networks, on the SWaT industrial dataset.
 Experience:
 - Machine Learning Engineer, research internship, CNAM Paris, Sep 2025 to Mar 2026: built a scalable preprocessing pipeline for time series cybersecurity data, detecting and filtering attack-related anomalies across 4 benchmark datasets; implemented an anomaly-aware training and evaluation workflow for GNN intrusion detection models, validated against 4 attack types; designed reproducible evaluation protocols comparing anomaly-filtering strategies.
@@ -15,7 +15,7 @@ Experience:
 - Embedded systems and IoT intern, ESSE (Sfax), Feb to Jun 2022: wearable EMG monitoring system with ESP32 firmware, Grove-EMG sensors on 2 muscle groups, Flutter app with Firebase real-time sync, EMG signal processing in MATLAB, 20+ test sessions.
 - Intern, IGL Distribution (Sfax), Jun to Jul 2021: smart advertising display on Arduino with Wi-Fi and a real-time web interface.
 - Intern, STEG (Sfax), Jul 2020: energy consumption database, analysis with VBA and Excel.
-Education: M.Sc. University of Cagliari (2023 to 2026); Erasmus exchange at CNAM Paris (Sep 2024 to Feb 2025: big data, network security, digital forensics, web security, malware analysis); Master 1 in Embedded Systems at ENETCOM Sfax (2023); Bachelor in ICT, IoT specialisation, ENETCOM (2022).
+Education: M.Sc. University of Cagliari (Oct 2023 to Sep 2026); Erasmus exchange at CNAM Paris (Sep 2024 to Feb 2025: big data, network security, digital forensics, web security, malware analysis); Master 1 in Embedded Systems at ENETCOM Sfax (Sep 2022 to May 2023); Bachelor in ICT, IoT specialisation, ENETCOM (graduated Jul 2022).
 Projects: AeroRUL predictive maintenance on NASA CMAPSS (PostgreSQL, RabbitMQ, Flask, Next.js); VisionLab image classification server (FastAPI, TorchVision); PassGuard password strength classifier (TF-IDF, logistic regression, AdaBoost, XGBoost); Zedify Laravel e-commerce platform; medical image classification (skin cancer, 500+ images, above 90% accuracy).
 Skills: Python, PyTorch, TensorFlow/Keras, scikit-learn, pandas, NumPy, GNNs, time series, anomaly detection, image classification; intrusion detection, network security, forensics, malware analysis, web security; C/C++, Java, JavaScript, MATLAB, VBA, Laravel, Flutter, Firebase, Git; ESP32, Arduino, Raspberry Pi, FPGA, VHDL, LabVIEW.
 Languages: Arabic (native), French (fluent, C1), English (fluent, C1), Italian (intermediate).
