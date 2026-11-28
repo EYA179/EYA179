@@ -61,40 +61,8 @@
     'c5.k': '05 · Prochaine étape',
     'c5.h': 'Ouverte aux thèses et aux postes en machine learning',
     'c5.p': "J'ai obtenu mon master en septembre 2026. Je suis à Paris et disponible dès maintenant. Je m'intéresse au machine learning sur graphes, à la détection d'anomalies, aux séries temporelles et au machine learning pour les réseaux et la sécurité.",
-    'ask.k': 'Interroger mon assistant',
-    'chip.research': 'Sur quoi porte ta recherche ?', 'chip.phd': 'Tu cherches une thèse ?',
-    'chip.projects': 'Montre-moi tes projets', 'chip.stack': 'Tes outils ?',
-    'ask.label': 'Poser une question à Eya', 'ask.ph': 'Posez-moi une question…',
-    'ask.note': "Les réponses viennent d'un assistant IA qui connaît mon CV. Pour tout ce qui est important, écrivez-moi.",
   };
 
-
-  const GREETING = {
-    en: "Hello! Ask me about my research, my projects or the positions I am looking for.",
-    fr: "Bonjour ! Posez-moi une question sur ma recherche, mes projets ou les postes que je recherche.",
-  };
-
-  /* Prepared answers: used for the chips when the AI is unavailable. */
-  const CANNED = {
-    en: {
-      research: "During my research internship at CNAM Paris I worked on anomaly detection for cybersecurity: a preprocessing pipeline over 4 benchmark datasets and a training and evaluation workflow for graph neural network intrusion detection. My thesis combined PCA, Dynamic Time Warping and GNNs on multivariate time series from the SWaT industrial dataset.",
-      phd: "Yes! I finished my M.Sc. in Cybersecurity and Artificial Intelligence in September 2026 and I'm looking for a funded PhD in France, ideally around graph ML, anomaly detection, time series or ML for security. I'm based in Paris and available now.",
-      projects: "A few of them: AeroRUL (predictive maintenance on NASA CMAPSS), VisionLab (an image classification server with TorchVision), PassGuard (password strength classification) and Zedify (a Laravel e-commerce platform). They're all in the Projects section with live links.",
-      stack: "Mostly Python with PyTorch, scikit-learn, pandas and NumPy, plus TensorFlow/Keras. I also work with C/C++, MATLAB, Laravel and Flutter, and on the hardware side ESP32, Arduino and Raspberry Pi.",
-      contact: "The easiest is email: eyazineddine902@gmail.com. You can also find me on LinkedIn (linkedin.com/in/eyazineddine).",
-      offline: "My assistant is offline right now. The best way to ask me is by email: eyazineddine902@gmail.com.",
-      busy: "That's a lot of questions at once! Give it a minute, or email me at eyazineddine902@gmail.com.",
-    },
-    fr: {
-      research: "Pendant mon stage de recherche au CNAM Paris, j'ai travaillé sur la détection d'anomalies pour la cybersécurité : une chaîne de prétraitement sur 4 jeux de données de référence et un protocole d'entraînement et d'évaluation de modèles GNN pour la détection d'intrusions. Mon mémoire combinait ACP, Dynamic Time Warping et GNN sur les séries temporelles du jeu de données industriel SWaT.",
-      phd: "Oui ! J'ai obtenu mon master en cybersécurité et intelligence artificielle en septembre 2026 et je cherche une thèse financée en France, idéalement autour du graph ML, de la détection d'anomalies, des séries temporelles ou du ML pour la sécurité. Je suis à Paris et disponible dès maintenant.",
-      projects: "Quelques-uns : AeroRUL (maintenance prédictive sur NASA CMAPSS), VisionLab (serveur de classification d'images avec TorchVision), PassGuard (classification de la robustesse des mots de passe) et Zedify (plateforme e-commerce Laravel). Tout est dans la section Projets, avec les liens.",
-      stack: "Surtout Python avec PyTorch, scikit-learn, pandas et NumPy, et aussi TensorFlow/Keras. Je travaille aussi en C/C++, MATLAB, Laravel et Flutter, et côté matériel avec ESP32, Arduino et Raspberry Pi.",
-      contact: "Le plus simple est l'email : eyazineddine902@gmail.com. Tu peux aussi me trouver sur LinkedIn (linkedin.com/in/eyazineddine).",
-      offline: "Mon assistant est hors ligne pour le moment. Le mieux est de m'écrire : eyazineddine902@gmail.com.",
-      busy: "Beaucoup de questions d'un coup ! Réessaie dans une minute, ou écris-moi à eyazineddine902@gmail.com.",
-    },
-  };
 
   /* ── Language ── */
   const EN = {};
@@ -115,7 +83,6 @@
     lang = lang === 'fr' ? 'en' : 'fr';
     store.set('lang', lang);
     applyLang();
-    if (!history.length) typeInto(GREETING[lang]);
   });
   applyLang();
 
@@ -124,76 +91,6 @@
     const light = root.classList.toggle('light');
     store.set('theme', light ? 'light' : 'dark');
     if (window._setTiles) window._setTiles(light);
-  });
-
-  /* ── Speech bubble ── */
-  const bubble = document.getElementById('bubble');
-  const bubbleText = document.getElementById('bubbleText');
-  let typingTimer = null;
-
-  function typeInto(text) {
-    clearInterval(typingTimer);
-    bubble.classList.remove('thinking');
-    if (reduced) { bubbleText.textContent = text; return; }
-    let i = 0;
-    bubbleText.textContent = '';
-    const step = Math.max(1, Math.round(text.length / 220));
-    typingTimer = setInterval(() => {
-      i += step;
-      bubbleText.textContent = text.slice(0, i);
-      if (i >= text.length) clearInterval(typingTimer);
-    }, 22);
-  }
-  function thinking() {
-    clearInterval(typingTimer);
-    bubble.classList.add('thinking');
-    bubbleText.innerHTML = '<span class="dots" aria-label="…"><span></span><span></span><span></span></span>';
-  }
-  // Type the greeting only once the chat scrolls into view.
-  if ('IntersectionObserver' in window) {
-    const go = new IntersectionObserver(es => {
-      if (es[0].isIntersecting) { if (!history.length) typeInto(GREETING[lang]); go.disconnect(); }
-    }, { threshold: 0.4 });
-    go.observe(bubble);
-  } else typeInto(GREETING[lang]);
-
-  /* ── Chat ── */
-  const history = [];
-  const form = document.getElementById('askForm');
-  const input = document.getElementById('askInput');
-  const sendBtn = document.getElementById('askBtn');
-  let busy = false;
-
-  async function ask(question, cannedKey) {
-    if (busy || !question.trim()) return;
-    busy = true; sendBtn.disabled = true;
-    thinking();
-    let answer = null;
-    try {
-      const r = await fetch('/api/chat', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ question, history: history.slice(-6), lang }),
-      });
-      if (r.status === 429) answer = CANNED[lang].busy;
-      else if (r.ok) { const d = await r.json(); answer = (d && d.answer) || null; }
-    } catch (e) { /* network or no backend: fall through */ }
-    if (!answer) answer = cannedKey ? CANNED[lang][cannedKey] : CANNED[lang].offline;
-    history.push({ role: 'user', content: question }, { role: 'assistant', content: answer });
-    typeInto(answer);
-    busy = false; sendBtn.disabled = false;
-  }
-
-  document.getElementById('chips').addEventListener('click', e => {
-    const b = e.target.closest('.chip');
-    if (b) ask(b.textContent.trim(), b.dataset.q);
-  });
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const q = input.value.trim();
-    if (!q) return;
-    input.value = '';
-    ask(q, null);
   });
 
   /* ── Reading progress + active chapter ── */
@@ -212,7 +109,7 @@
   onScroll();
 
   /* ── Reveal on scroll (content is visible by default; only below-the-fold items animate in) ── */
-  const revealEls = document.querySelectorAll('.chapter h2, .chapter > p, .facts li, blockquote, .stat, .beat, .result, .talk, .project, .toolbox, .chat');
+  const revealEls = document.querySelectorAll('.chapter h2, .chapter > p, .facts li, blockquote, .stat, .beat, .result, .talk, .project, .toolbox');
   if (!reduced && 'IntersectionObserver' in window) {
     const ro = new IntersectionObserver(entries => {
       entries.forEach(en => {
