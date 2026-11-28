@@ -14,8 +14,10 @@
     'pro.role': 'Intelligence artificielle et cybersécurité',
     'pro.p': "Master en ingénierie informatique, cybersécurité et intelligence artificielle de l'Université de Cagliari, avec six mois de recherche au CNAM Paris. Je cherche une thèse financée ou un poste en machine learning en France.",
     'pro.cv': 'CV (PDF)', 'pro.start': 'Mon parcours', 'pro.contact': 'Contact',
-    'pro.f1': 'Cybersécurité et IA, 2026', 'pro.f2u': 'mois', 'pro.f2': 'de recherche en ML au CNAM Paris',
-    'pro.f3': "d'AUC en test sur SWaT avec ma méthode de graphe", 'pro.f4': 'langues : arabe, français, anglais, italien',
+    'pro.f1': 'Cybersécurité et IA, Université de Cagliari, 2026',
+    'pro.f2t': 'Master 1', 'pro.f2': 'Systèmes embarqués, ENETCOM Sfax, 2023',
+    'pro.f3t': 'Licence', 'pro.f3': 'TIC, spécialité IoT, ENETCOM Sfax, 2022',
+    'pro.f4': 'langues : anglais, français, italien, arabe',
     'take.k': 'Ce que j’en retiens',
 
     'c1.k': '01 · Fondations',
