@@ -11,8 +11,8 @@
   const FR = {
     'nav.1': 'Fondations', 'nav.2': 'Spécialisation', 'nav.3': 'Recherche', 'nav.4': 'Projets', 'nav.5': 'Contact',
     'pro.k': 'Ingénieure IA · Paris',
-    'pro.role': 'Intelligence artificielle et cybersécurité',
-    'pro.p': "Master en ingénierie informatique, cybersécurité et intelligence artificielle de l'Université de Cagliari, avec six mois de recherche au CNAM Paris. Je cherche une thèse financée ou un poste en machine learning en France.",
+    'pro.role': 'IA, réseaux et cybersécurité',
+    'pro.p': "Master en ingénierie informatique, IA et cybersécurité de l'Université de Cagliari, avec six mois de recherche au CNAM Paris. Je cherche une thèse financée ou un poste en machine learning en France.",
     'pro.cv': 'CV (PDF)', 'pro.start': 'Mon parcours', 'pro.contact': 'Contact',
     'pro.f1': 'Cybersécurité et IA, Université de Cagliari, 2026',
     'pro.f2t': 'Master 1', 'pro.f2': 'Systèmes embarqués, ENETCOM Sfax, 2023',
@@ -31,7 +31,7 @@
 
     'c2.k': '02 · Spécialisation',
     'c2.h': 'Intelligence artificielle et cybersécurité',
-    'c2.p1': "Je suis partie en Italie pour un master en ingénierie informatique, cybersécurité et intelligence artificielle, à l'Université de Cagliari, avec des cours de machine learning, de deep learning, de vision par ordinateur et de sécurité.",
+    'c2.p1': "Je suis partie en Italie pour un master en ingénierie informatique, IA et cybersécurité, à l'Université de Cagliari, avec des cours de machine learning, de deep learning, de vision par ordinateur et de sécurité.",
     'c2.p2': "J'ai développé un classifieur d'images de cancer de la peau sur plus de 500 images, avec plus de 90 % de précision, et j'ai été sélectionnée pour un échange Erasmus au CNAM Paris.",
     'c2.s1': "de précision en classification d'images médicales",
     'c2.s2': "images dans mon projet de classification du cancer de la peau",
