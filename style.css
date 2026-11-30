@@ -222,3 +222,4 @@ footer { text-align: center; padding: 40px 20px 60px; font-size: 14px; color: va
   .pending { opacity: 1; transform: none; }
   .result:not(.seen) .bar { transform: none; }
 }
+[hidden] { display: none !important; }

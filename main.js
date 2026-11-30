@@ -9,7 +9,7 @@
 
   /* ── French strings (English lives in the HTML) ── */
   const FR = {
-    'nav.1': 'Fondations', 'nav.2': 'Spécialisation', 'nav.3': 'Recherche', 'nav.4': 'Projets', 'nav.5': 'Contact',
+    'nav.1': 'Fondations', 'nav.2': 'Spécialisation', 'nav.3': 'Recherche', 'nav.4': 'Compétences', 'nav.5': 'Contact',
     'pro.k': 'Ingénieure IA · Paris',
     'pro.role': 'IA, réseaux et cybersécurité',
     'pro.p': "Master en ingénierie informatique, IA et cybersécurité de l'Université de Cagliari, avec six mois de recherche au CNAM Paris. Je cherche une thèse financée ou un poste en machine learning en France.",
@@ -44,8 +44,8 @@
     'c3.tk': 'Séminaire de l’équipe ROC · CNAM Paris · 10 décembre 2025',
     'c3.tl': 'Voir la page du séminaire ↗',
 
-    'c4.k': '04 · Projets',
-    'c4.h': 'Projets appliqués',
+    'c4.k': '04 · Compétences',
+    'c4.h': 'Boîte à outils',
     'p1.d': "Prédit la durée de vie restante de moteurs d'avion : ingestion, prétraitement, modèle et interface de prédiction.",
     'p2.d': "Un serveur de classification d'images avec des modèles TorchVision : envoi, transformations, histogrammes et résultats téléchargeables.",
     'p3.d': 'Classe les mots de passe en faibles, moyens et forts avec des variables TF-IDF et une comparaison de modèles supervisés.',
