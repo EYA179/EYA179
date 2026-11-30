@@ -32,9 +32,6 @@
     'c2.k': '02 · Spécialisation',
     'c2.h': 'Intelligence artificielle et cybersécurité',
     'c2.p1': "Je suis partie en Italie pour un master en ingénierie informatique, IA et cybersécurité, à l'Université de Cagliari, avec des cours de machine learning, de deep learning, de vision par ordinateur et de sécurité.",
-    'c2.p2': "J'ai développé un classifieur d'images de cancer de la peau sur plus de 500 images, avec plus de 90 % de précision, et j'ai été sélectionnée pour un échange Erasmus au CNAM Paris.",
-    'c2.s1': "de précision en classification d'images médicales",
-    'c2.s2': "images dans mon projet de classification du cancer de la peau",
 
     'c3.k': '03 · Recherche',
     'c3.h': 'Machine learning pour la sécurité des réseaux',
