@@ -18,6 +18,11 @@
     'pro.f2t': 'Master 1', 'pro.f2': 'Systèmes embarqués, ENETCOM Sfax, 2023',
     'pro.f3t': 'Licence', 'pro.f3': 'TIC, spécialité IoT, ENETCOM Sfax, 2022',
     'pro.f4': 'langues : anglais, français, italien, arabe',
+    'n.k': 'En ce moment', 'n.d': 'Mis à jour en décembre 2026',
+    'n.1t': 'Je cherche', 'n.1': 'Une thèse financée ou un poste en machine learning en France',
+    'n.2t': 'Basée à', 'n.2': 'Paris, disponible pour des entretiens',
+    'n.3t': 'Dernière présentation', 'n.3': "Séminaire de l'équipe ROC, CNAM Paris, décembre 2025",
+    'n.4t': "Centres d'intérêt", 'n.c1': "Détection d'anomalies", 'n.c2': 'Séries temporelles', 'n.c3': 'Sécurité des réseaux',
     'take.k': 'Ce que j’en retiens',
 
     'c1.k': '01 · Fondations',
