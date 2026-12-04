@@ -7,7 +7,6 @@
   <script>
     try {
       if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light');
-      var l = localStorage.getItem('lang'); if (l === 'fr' || l === 'en') document.documentElement.lang = l;
     } catch (e) {}
   </script>
   <meta name="description" content="Eya Zineddine, AI engineer in Paris, M.Sc. in Cybersecurity and Artificial Intelligence. From embedded sensors in Sfax to graph neural networks for network security at CNAM Paris." />
@@ -47,14 +46,13 @@
 <header class="top">
   <a class="brand" href="#prologue">Eya Zineddine</a>
   <nav class="chapters" aria-label="Chapters">
-    <a href="#ch1"><span>01</span> <b data-i18n="nav.1">Foundations</b></a>
-    <a href="#ch2"><span>02</span> <b data-i18n="nav.2">Specialisation</b></a>
-    <a href="#ch3"><span>03</span> <b data-i18n="nav.3">Research</b></a>
-    <a href="#ch4"><span>04</span> <b data-i18n="nav.4">Skills</b></a>
-    <a href="#ch5"><span>05</span> <b data-i18n="nav.5">Contact</b></a>
+    <a href="#ch1"><span>01</span> <b>Foundations</b></a>
+    <a href="#ch2"><span>02</span> <b>Specialisation</b></a>
+    <a href="#ch3"><span>03</span> <b>Research</b></a>
+    <a href="#ch4"><span>04</span> <b>Skills</b></a>
+    <a href="#ch5"><span>05</span> <b>Contact</b></a>
   </nav>
   <div class="ctrls">
-    <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language">FR</button>
     <button class="icon-btn theme-btn" id="themeBtn" type="button" aria-label="Toggle light or dark mode">
       <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
@@ -69,30 +67,29 @@
     <span id="hero" aria-hidden="true"></span><span id="about" aria-hidden="true"></span>
     <div class="prologue-inner">
       <div class="prologue-text">
-        <p class="kicker" data-i18n="pro.k">AI Engineer · Paris</p>
+        <p class="kicker">AI Engineer · Paris</p>
         <h1>Eya Zineddine</h1>
-        <p class="role" data-i18n="pro.role">AI, Networks and Cybersecurity</p>
-        <p class="lede" data-i18n="pro.p">M.Sc. in Computer Engineering, AI and Cybersecurity from the University of Cagliari, with six months of research at CNAM Paris. I am looking for a funded PhD or a machine learning role in France.</p>
+        <p class="role">AI, Networks and Cybersecurity</p>
+        <p class="lede">M.Sc. in Computer Engineering, AI and Cybersecurity from the University of Cagliari, with six months of research at CNAM Paris. I am looking for a funded PhD or a machine learning role in France.</p>
         <div class="cta">
-          <a class="btn" href="assets/Eya_Zineddine_Resume.pdf" target="_blank" rel="noopener" data-i18n="pro.cv">Resume (PDF)</a>
-          <a class="btn ghost" href="#ch1" data-i18n="pro.start">My career path</a>
-          <a class="btn ghost" href="#ch5" data-i18n="pro.contact">Contact</a>
+          <a class="btn" href="assets/Eya_Zineddine_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+          <a class="btn ghost" href="#ch1">My career path</a>
+          <a class="btn ghost" href="#ch5">Contact</a>
         </div>
         <dl class="facts-row">
-          <div><dt>M.Sc.</dt><dd data-i18n="pro.f1">Cybersecurity and AI, University of Cagliari, 2026</dd></div>
-          <div><dt data-i18n="pro.f2t">Master 1</dt><dd data-i18n="pro.f2">Embedded Systems, ENETCOM Sfax, 2023</dd></div>
-          <div><dt data-i18n="pro.f3t">Bachelor</dt><dd data-i18n="pro.f3">ICT, IoT specialisation, ENETCOM Sfax, 2022</dd></div>
-          <div><dt>4</dt><dd data-i18n="pro.f4">languages: English, French, Italian, Arabic</dd></div>
+          <div><dt>M.Sc.</dt><dd>Cybersecurity and AI, University of Cagliari, 2026</dd></div>
+          <div><dt>Master 1</dt><dd>Embedded Systems, ENETCOM Sfax, 2023</dd></div>
+          <div><dt>Bachelor</dt><dd>ICT, IoT specialisation, ENETCOM Sfax, 2022</dd></div>
+          <div><dt>4</dt><dd>languages: English, French, Italian, Arabic</dd></div>
         </dl>
       </div>
-      <aside class="now" aria-label="What I am doing now">
-        <p class="now-head"><span class="pulse" aria-hidden="true"></span><span data-i18n="n.k">Now</span><span class="now-date" data-i18n="n.d">Updated December 2026</span></p>
-        <dl>
-          <div><dt data-i18n="n.1t">Looking for</dt><dd data-i18n="n.1">A funded PhD or a machine learning role in France</dd></div>
-          <div><dt data-i18n="n.2t">Based in</dt><dd data-i18n="n.2">Paris, available for interviews</dd></div>
-          <div><dt data-i18n="n.3t">Latest talk</dt><dd><a href="https://roc.cnam.fr/?p=5149" target="_blank" rel="noopener">Enhancing Anomaly Detection Using GNNs with PCA and DTW</a><span data-i18n="n.3">ROC team seminar, CNAM Paris, December 2025</span></dd></div>
-          <div><dt data-i18n="n.4t">Interests</dt><dd><ul class="chips"><li data-i18n="n.c1">Anomaly detection</li><li data-i18n="n.c2">Time series</li><li>GNNs</li><li data-i18n="n.c3">Network security</li></ul></dd></div>
-        </dl>
+      <aside class="talkcard" aria-label="Latest research talk">
+        <p class="kicker">Latest talk</p>
+        <h2>Enhancing Anomaly Detection Using GNNs with PCA and DTW</h2>
+        <p class="talk-meta">ROC team seminar · CNAM Paris · 10 December 2025</p>
+        <p class="talk-sum">How to build the graph a graph neural network needs from the signals alone, when the real dependencies between variables are unknown and their names are anonymised.</p>
+        <ul class="chips"><li>Graph neural networks</li><li>PCA</li><li>Dynamic Time Warping</li><li>Anomaly detection</li></ul>
+        <a class="btn ghost" href="https://roc.cnam.fr/?p=5149" target="_blank" rel="noopener">See the seminar page ↗</a>
       </aside>
     </div>
       </section>
@@ -110,47 +107,47 @@
 
       <!-- Chapter 1 -->
       <section class="chapter" id="ch1" data-stop="0">
-        <p class="kicker"><span data-i18n="c1.k">01 · Foundations</span> · Sfax, Tunisia · 2018 to 2023</p>
-        <h2 data-i18n="c1.h">Embedded systems and real-world signals</h2>
-        <p data-i18n="c1.p1">I trained as an engineer at ENETCOM Sfax, with a Licence in ICT (IoT) and a Master 1 in Embedded Systems. At ESSE, I designed a wearable EMG monitoring system: ESP32 firmware, sensors on two muscle groups, a Flutter app with real-time Firebase sync, and signal processing in MATLAB.</p>
-        <p data-i18n="c1.p2">Validating it over more than 20 supervised test sessions taught me to work with noisy, incomplete data and to check it carefully before drawing conclusions.</p>
+        <p class="kicker"><span>01 · Foundations</span> · Sfax, Tunisia · 2018 to 2023</p>
+        <h2>Embedded systems and real-world signals</h2>
+        <p>I trained as an engineer at ENETCOM Sfax, with a Licence in ICT (IoT) and a Master 1 in Embedded Systems. At ESSE, I designed a wearable EMG monitoring system: ESP32 firmware, sensors on two muscle groups, a Flutter app with real-time Firebase sync, and signal processing in MATLAB.</p>
+        <p>Validating it over more than 20 supervised test sessions taught me to work with noisy, incomplete data and to check it carefully before drawing conclusions.</p>
         <ul class="facts">
-          <li data-i18n="c1.f1"><b>Licence in ICT, IoT</b>, then Master 1 in Embedded Systems</li>
-          <li data-i18n="c1.f2"><b>Four internships</b>: STEG, IGL Distribution, ESSE, Exadev</li>
-          <li data-i18n="c1.f3"><b>From hardware to web</b>: Arduino display, Laravel e-commerce platform</li>
+          <li><b>Licence in ICT, IoT</b>, then Master 1 in Embedded Systems</li>
+          <li><b>Four internships</b>: STEG, IGL Distribution, ESSE, Exadev</li>
+          <li><b>From hardware to web</b>: Arduino display, Laravel e-commerce platform</li>
         </ul>
-        <blockquote><span class="bq-k" data-i18n="take.k">Key takeaway</span><span data-i18n="c1.q">Reliable results start with reliable data.</span></blockquote>
+        <blockquote><span class="bq-k">Key takeaway</span><span>Reliable results start with reliable data.</span></blockquote>
       </section>
 
       <!-- Chapter 2 -->
       <section class="chapter" id="ch2" data-stop="1">
-        <p class="kicker"><span data-i18n="c2.k">02 · Specialisation</span> · Cagliari, Sardinia · 2023 to 2024</p>
-        <h2 data-i18n="c2.h">Artificial intelligence and cybersecurity</h2>
-        <p data-i18n="c2.p1">I moved to Italy for an M.Sc. in Computer Engineering, AI and Cybersecurity at the University of Cagliari, with courses in machine learning, deep learning, computer vision and security.</p>
+        <p class="kicker"><span>02 · Specialisation</span> · Cagliari, Sardinia · 2023 to 2024</p>
+        <h2>Artificial intelligence and cybersecurity</h2>
+        <p>I moved to Italy for an M.Sc. in Computer Engineering, AI and Cybersecurity at the University of Cagliari, with courses in machine learning, deep learning, computer vision and security.</p>
       </section>
 
       <!-- Chapter 3 -->
       <section class="chapter" id="ch3" data-stop="2">
-        <p class="kicker"><span data-i18n="c3.k">03 · Research</span> · Paris, France · 2024 to 2026</p>
-        <h2 data-i18n="c3.h">Machine learning for network security</h2>
-        <p data-i18n="c3.p1">During my Erasmus semester at CNAM Paris I studied network security, big data, digital forensics and malware analysis. I then joined the ROC research team for a six-month research internship (September 2025 to March 2026) on graph-based anomaly detection.</p>
+        <p class="kicker"><span>03 · Research</span> · Paris, France · 2024 to 2026</p>
+        <h2>Machine learning for network security</h2>
+        <p>During my Erasmus semester at CNAM Paris I studied network security, big data, digital forensics and malware analysis. I then joined the ROC research team for a six-month research internship (September 2025 to March 2026) on graph-based anomaly detection.</p>
 
         <div class="beat">
-          <p class="beat-k" data-i18n="c3.b1k">The problem</p>
-          <p data-i18n="c3.b1">A graph neural network is only as good as the graph you give it. In real monitoring systems, nobody knows the true dependencies between variables, and their names are often anonymised.</p>
+          <p class="beat-k">The problem</p>
+          <p>A graph neural network is only as good as the graph you give it. In real monitoring systems, nobody knows the true dependencies between variables, and their names are often anonymised.</p>
         </div>
         <div class="beat">
-          <p class="beat-k" data-i18n="c3.b2k">My approach</p>
-          <p data-i18n="c3.b2">A graph construction method that uses only the signals: PCA keeps the main patterns, and Dynamic Time Warping compares signals by shape, tolerating time shifts. It requires no feature names and plugs into the GraGOD framework without changing the models.</p>
+          <p class="beat-k">My approach</p>
+          <p>A graph construction method that uses only the signals: PCA keeps the main patterns, and Dynamic Time Warping compares signals by shape, tolerating time shifts. It requires no feature names and plugs into the GraGOD framework without changing the models.</p>
         </div>
-        <p data-i18n="c3.p2">On CISCO and WADI, results stayed close to chance across all graph configurations, which pointed to data quality as the main limitation. This is what draws me to research on better network data.</p>
+        <p>On CISCO and WADI, results stayed close to chance across all graph configurations, which pointed to data quality as the main limitation. This is what draws me to research on better network data.</p>
 
         <figure class="talk">
           <img src="assets/roc-seminar.jpg" alt="Eya presenting graph neural networks at the ROC team seminar, CNAM Paris" loading="lazy" width="1536" height="1152" />
           <figcaption>
-            <span class="kicker" data-i18n="c3.tk">ROC team seminar · CNAM Paris · 10 December 2025</span>
+            <span class="kicker">ROC team seminar · CNAM Paris · 10 December 2025</span>
             <b>Enhancing Anomaly Detection Using GNNs with PCA and DTW</b>
-            <a href="https://roc.cnam.fr/?p=5149" target="_blank" rel="noopener" data-i18n="c3.tl">See the seminar page ↗</a>
+            <a href="https://roc.cnam.fr/?p=5149" target="_blank" rel="noopener">See the seminar page ↗</a>
           </figcaption>
         </figure>
       </section>
@@ -160,58 +157,58 @@
 
   <!-- Chapter 4 -->
   <section class="chapter wide" id="ch4">
-    <p class="kicker"><span data-i18n="c4.k">04 · Skills</span></p>
-    <h2 data-i18n="c4.h">Toolbox</h2>
+    <p class="kicker"><span>04 · Skills</span></p>
+    <h2>Toolbox</h2>
     <div class="projects" hidden>
       <article class="project">
         <p class="tagline">NASA CMAPSS · RUL</p>
         <h3>AeroRUL Predictive Maintenance</h3>
-        <p data-i18n="p1.d">Predicts the remaining useful life of aircraft engines: ingestion, preprocessing, model workflow and a prediction interface.</p>
+        <p>Predicts the remaining useful life of aircraft engines: ingestion, preprocessing, model workflow and a prediction interface.</p>
         <p class="stack">PostgreSQL · RabbitMQ · Flask · Next.js</p>
-        <div class="links"><a href="https://aero-rul-predictive-maintenance.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/AeroRUL-Predictive-Maintenance" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <div class="links"><a href="https://aero-rul-predictive-maintenance.eyazineddine.com" target="_blank" rel="noopener">Live site ↗</a><a href="https://github.com/EYA179/AeroRUL-Predictive-Maintenance" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
       <article class="project">
         <p class="tagline">FastAPI · Computer Vision</p>
         <h3>VisionLab Image Classification</h3>
-        <p data-i18n="p2.d">An image classification server with TorchVision models: upload, transformations, histograms and downloadable results.</p>
+        <p>An image classification server with TorchVision models: upload, transformations, histograms and downloadable results.</p>
         <p class="stack">FastAPI · TorchVision · ImageNet · PIL</p>
-        <div class="links"><a href="https://vision-lab-image-classification.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/VisionLab-Image-Classification-Server" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <div class="links"><a href="https://vision-lab-image-classification.eyazineddine.com" target="_blank" rel="noopener">Live site ↗</a><a href="https://github.com/EYA179/VisionLab-Image-Classification-Server" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
       <article class="project">
         <p class="tagline">Machine Learning · NLP</p>
         <h3>PassGuard Password Strength</h3>
-        <p data-i18n="p3.d">Classifies weak, medium and strong passwords with TF-IDF features and a comparison of supervised models.</p>
+        <p>Classifies weak, medium and strong passwords with TF-IDF features and a comparison of supervised models.</p>
         <p class="stack">TF-IDF · Logistic Regression · AdaBoost · XGBoost</p>
-        <div class="links"><a href="https://passguard-password-strength-classi.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/PassGuard-Password-Strength-Classifier" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <div class="links"><a href="https://passguard-password-strength-classi.eyazineddine.com" target="_blank" rel="noopener">Live site ↗</a><a href="https://github.com/EYA179/PassGuard-Password-Strength-Classifier" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
       <article class="project">
         <p class="tagline">Laravel · E-commerce</p>
         <h3>Zedify Tech Commerce</h3>
-        <p data-i18n="p4.d">A tech shop with catalogue, cart, checkout, contact forms and an admin dashboard.</p>
+        <p>A tech shop with catalogue, cart, checkout, contact forms and an admin dashboard.</p>
         <p class="stack">Laravel · Blade · Eloquent · SQLite</p>
-        <div class="links"><a href="https://zedify-tech-commerce.eyazineddine.com" target="_blank" rel="noopener" data-i18n="p.site">Live site ↗</a><a href="https://github.com/EYA179/Zedify-Tech-Commerce" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <div class="links"><a href="https://zedify-tech-commerce.eyazineddine.com" target="_blank" rel="noopener">Live site ↗</a><a href="https://github.com/EYA179/Zedify-Tech-Commerce" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
     </div>
 
     <div class="toolbox">
-      <div><h4 data-i18n="t.ml">Machine learning</h4><p>PyTorch · scikit-learn · TensorFlow / Keras · pandas · NumPy · GNNs</p></div>
-      <div><h4 data-i18n="t.sec">Security</h4><p data-i18n="t.secv">Intrusion detection · network security · forensics · malware analysis</p></div>
-      <div><h4 data-i18n="t.code">Code</h4><p>Python · C / C++ · Java · JavaScript · MATLAB · SQL</p></div>
-      <div><h4 data-i18n="t.sys">Systems</h4><p>ESP32 · Arduino · Raspberry Pi · FPGA · Laravel · Flutter</p></div>
+      <div><h4>Machine learning</h4><p>PyTorch · scikit-learn · TensorFlow / Keras · pandas · NumPy · GNNs</p></div>
+      <div><h4>Security</h4><p>Intrusion detection · network security · forensics · malware analysis</p></div>
+      <div><h4>Code</h4><p>Python · C / C++ · Java · JavaScript · MATLAB · SQL</p></div>
+      <div><h4>Systems</h4><p>ESP32 · Arduino · Raspberry Pi · FPGA · Laravel · Flutter</p></div>
     </div>
   </section>
 
   <!-- Chapter 5 -->
   <section class="chapter wide finale" id="ch5">
     <span id="contact" aria-hidden="true"></span>
-    <p class="kicker"><span data-i18n="c5.k">05 · Next step</span> · Paris · 2026</p>
-    <h2 data-i18n="c5.h">Open to PhD positions and machine learning roles</h2>
-    <p class="lede" data-i18n="c5.p">I completed my M.Sc. in September 2026 and I am based in Paris, available now. I am interested in graph machine learning, anomaly detection, time series and machine learning for networks and security.</p>
+    <p class="kicker"><span>05 · Next step</span> · Paris · 2026</p>
+    <h2>Open to PhD positions and machine learning roles</h2>
+    <p class="lede">I completed my M.Sc. in September 2026 and I am based in Paris, available now. I am interested in graph machine learning, anomaly detection, time series and machine learning for networks and security.</p>
     <div class="cta">
       <a class="btn" href="mailto:eyazineddine902@gmail.com">eyazineddine902@gmail.com</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/eyazineddine/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn ghost" href="https://github.com/EYA179" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn ghost" href="assets/Eya_Zineddine_Resume.pdf" target="_blank" rel="noopener" data-i18n="pro.cv">Resume (PDF)</a>
+      <a class="btn ghost" href="assets/Eya_Zineddine_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
     </div>
 
   </section>
